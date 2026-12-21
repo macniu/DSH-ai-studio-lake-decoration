@@ -697,8 +697,8 @@ window.__ModuleLoader__.load({
 
     const SETTINGS_TEXT = {
       zh: {
-        sectionLabel: '输入框冰湖动画',
-        heading: '输入框冰湖动画',
+        sectionLabel: 'DSH 输入框冰湖动画',
+        heading: 'DSH 输入框冰湖动画',
         intro: '空闲时，输入框会缓缓结冰，变成一块正在播放冰上活动的冰面；开始输入即解冻。',
         optionTitle: '输入框有内容时也播放动画',
         optionDesc: '默认关闭。开启后，即使已经输入了文字，停顿约 3 秒也会播放；有文字时不叠加磨砂折射，保证文字清晰。',
@@ -710,8 +710,8 @@ window.__ModuleLoader__.load({
         saveFailed: '保存失败，请重试',
       },
       en: {
-        sectionLabel: 'Frozen lake composer',
-        heading: 'Frozen lake composer',
+        sectionLabel: 'DSH frozen lake composer',
+        heading: 'DSH frozen lake composer',
         intro: 'When the composer sits idle, it slowly ices over into an animated frozen lake; typing thaws it away.',
         optionTitle: 'Play the animation even when text is present',
         optionDesc: 'Off by default. When on, the animation still plays after a ~3 second pause in a non-empty composer; the frosted-glass refraction is skipped while text is present so the text stays crisp.',
