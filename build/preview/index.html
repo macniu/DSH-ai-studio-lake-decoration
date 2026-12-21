@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#0f1115;height:100%}
+.wrap{position:absolute;left:400px;top:120px;width:800px;height:120px;border-radius:24px;background:#0e1622;overflow:visible}
+#c{position:absolute;left:0;top:-56px;width:100%;height:calc(100% + 56px)}
+</style></head>
+<body>
+<div class="wrap"><canvas id="c"></canvas></div>
+<script src="../../plugin/lake.js"></script>
+<script>
+const canvas=document.getElementById('c');
+const fl=window.FrozenLake;
+const dpr=window.devicePixelRatio||1;
+let ctrl;
+try {
+  ctrl=new fl.Controller(canvas,{theme:'dark',borderRadius:24,eH:56,paa:true,events:fl.events,seed:20261215,XB:true});
+  ctrl.resize(800,120,dpr,24);
+  window.__ctrl=ctrl;
+  console.log('controller ok', ctrl);
+} catch(e) { console.error('err', e); }
+</script>
+</body></html>

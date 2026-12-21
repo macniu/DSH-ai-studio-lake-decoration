@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Frozen lake with a skater">
+  <defs>
+    <clipPath id="lk-icon-clip">
+      <rect x="2" y="2" width="60" height="60" rx="14"/>
+    </clipPath>
+    <linearGradient id="lk-icon-bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e4269"/>
+      <stop offset="0.55" stop-color="#0e2339"/>
+      <stop offset="1" stop-color="#07121f"/>
+    </linearGradient>
+    <radialGradient id="lk-icon-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7ec4e8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7ec4e8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lk-icon-ice" x1="32" y1="34.5" x2="32" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9ed6fa" stop-opacity="0.58"/>
+      <stop offset="0.55" stop-color="#4f92c1" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#1d4a72" stop-opacity="0.44"/>
+    </linearGradient>
+    <linearGradient id="lk-icon-fig" x1="30" y1="15" x2="44" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c4e6ff"/>
+    </linearGradient>
+    <radialGradient id="lk-icon-warm" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe394" stop-opacity="0.9"/>
+      <stop offset="0.35" stop-color="#ffe394" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#ffe394" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#lk-icon-bg)"/>
+
+  <g clip-path="url(#lk-icon-clip)">
+    <circle cx="18" cy="12" r="26" fill="url(#lk-icon-glow)"/>
+
+    <!-- ice sheet -->
+    <path d="M7 43.5 C12 36.5 21 34.5 32 34.5 C43 34.5 52 36.5 57 43.5 C52 51.5 43 54.5 32 54.5 C21 54.5 12 51.5 7 43.5 Z" fill="url(#lk-icon-ice)" stroke="#bfe8ff" stroke-opacity="0.5" stroke-width="1"/>
+    <path d="M15 43 C22 39.6 30 38.4 40 38.4" fill="none" stroke="#e0f4ff" stroke-opacity="0.32" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M36 48.4 C42 49 48 48.5 52.5 46.4" fill="none" stroke="#e0f4ff" stroke-opacity="0.2" stroke-width="1.3" stroke-linecap="round"/>
+
+    <!-- cracks -->
+    <g fill="none" stroke="#d9f3ff" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 46 L18 44.2 L22 45.8 L28 43.6" stroke-opacity="0.72" stroke-width="1.2"/>
+      <path d="M37 48.2 L42 45.8 L46.2 47" stroke-opacity="0.5" stroke-width="1.1"/>
+      <path d="M22 51 L27 49.4 L30.2 51" stroke-opacity="0.45" stroke-width="1"/>
+    </g>
+
+    <!-- warm lantern light on the ice -->
+    <circle cx="50.5" cy="49.5" r="7.5" fill="url(#lk-icon-warm)"/>
+    <circle cx="50.5" cy="49.5" r="1.8" fill="#ffe394"/>
+
+    <!-- snowflake -->
+    <g transform="translate(16 17)" fill="none" stroke="#8ec8f0" stroke-width="1.5" stroke-linecap="round" opacity="0.92">
+      <path d="M0 -4.8 V4.8"/>
+      <path d="M0 -4.8 V4.8" transform="rotate(60)"/>
+      <path d="M0 -4.8 V4.8" transform="rotate(120)"/>
+      <path d="M-1.3 -4.2 L0 -3.1 L1.3 -4.2"/>
+      <path d="M-1.3 -4.2 L0 -3.1 L1.3 -4.2" transform="rotate(60)"/>
+      <path d="M-1.3 -4.2 L0 -3.1 L1.3 -4.2" transform="rotate(120)"/>
+      <circle cx="0" cy="0" r="1.1" fill="#8ec8f0" stroke="none"/>
+    </g>
+
+    <!-- skate tracks -->
+    <g fill="none" stroke="#7ec4e8" stroke-linecap="round">
+      <path d="M19 33.2 C23 27.8 27 24.8 32 23.4" stroke-opacity="0.5" stroke-width="1.4"/>
+      <path d="M16.2 37.6 C19.2 33.6 22 31 25 29.2" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- skater -->
+    <g fill="none" stroke="url(#lk-icon-fig)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M37.4 21.8 L34.8 30.8" stroke-width="3"/>
+      <path d="M36.8 23.6 L30.6 25.2" stroke-width="2.2"/>
+      <path d="M36.8 23 L43.6 20.6" stroke-width="2.2"/>
+      <path d="M34.8 30.8 L30.2 39.2" stroke-width="2.6"/>
+      <path d="M34.8 30.8 L40.4 38.6" stroke-width="2.6"/>
+    </g>
+    <circle cx="38" cy="17.5" r="3.1" fill="url(#lk-icon-fig)"/>
+    <g fill="none" stroke="#b8e6ff" stroke-width="1.5" stroke-linecap="round" opacity="0.95">
+      <path d="M26.8 40.4 L32.8 41.1"/>
+      <path d="M38.8 40.8 L44.4 41.2"/>
+    </g>
+
+    <!-- stars -->
+    <g fill="#b8e6ff">
+      <circle cx="50" cy="15.5" r="1" opacity="0.65"/>
+      <circle cx="45.5" cy="21.5" r="0.8" opacity="0.45"/>
+      <circle cx="27" cy="13" r="0.9" opacity="0.45"/>
+    </g>
+  </g>
+
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" fill="none" stroke="#a8d8f8" stroke-opacity="0.28" stroke-width="1.5"/>
+</svg>

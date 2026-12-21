@@ -1,0 +1,20 @@
+node_modules/
+.DS_Store
+
+# local research / captures (not redistributed)
+captured/
+reference/
+crawler/
+plugin.package.backup.json
+
+# generated screenshots and scratch files
+build/att/
+build/preview/*.png
+build/visual-check/
+build/*.png
+build/frozen-lake.js
+build/debug.mjs
+build/run-preview.mjs
+build/animate-preview.mjs
+build/probe-*.mjs
+build/check-static.mjs

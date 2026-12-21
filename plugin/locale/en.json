@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Frozen lake composer animation",
+    "description": "When the composer is idle for three seconds, a frozen-lake animation with frosted-glass refraction slowly ices over the whole composer card. Typing or interacting with the composer thaws it away in under a second; an option lets it play even with draft text.",
+    "detail": "docs/DETAIL.md"
+  }
+}

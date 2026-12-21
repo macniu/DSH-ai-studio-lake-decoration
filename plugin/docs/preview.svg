@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="The DSH composer card covered by a slowly forming frozen-lake animation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#131a24"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="1" stop-color="#161d29"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fd4f2" stop-opacity="0.42"/>
+      <stop offset="0.45" stop-color="#7ec4e8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#4f8fb8" stop-opacity="0.46"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="1.05" r="0.9">
+      <stop offset="0" stop-color="#ffe394" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffe394" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clipCard">
+      <rect x="80" y="96" width="800" height="140" rx="16" ry="16"/>
+    </clipPath>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="0.6"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="420" fill="url(#bg)"/>
+
+  <text x="80" y="58" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600">空闲 3 秒后，输入框缓缓结冰覆盖</text>
+  <text x="80" y="82" fill="#8b97a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">The whole composer card frosts over — typing thaws it away</text>
+
+  <!-- composer card -->
+  <rect x="80" y="96" width="800" height="140" rx="16" ry="16" fill="url(#card)" stroke="#2a3446" stroke-width="1"/>
+
+  <g clip-path="url(#clipCard)">
+    <!-- frozen lake surface -->
+    <rect x="80" y="96" width="800" height="140" fill="url(#ice)"/>
+    <rect x="80" y="150" width="800" height="86" fill="url(#glow)"/>
+    <!-- horizon and drifting ice lines -->
+    <g stroke="#dff2ff" stroke-opacity="0.5" fill="none" stroke-linecap="round">
+      <path d="M80 176 C 220 168, 360 184, 500 174 S 760 166, 880 176"/>
+      <path d="M80 206 C 200 198, 380 214, 540 204 S 780 196, 880 206" stroke-opacity="0.32"/>
+      <path d="M80 232 C 240 226, 420 240, 600 230 S 800 224, 880 232" stroke-opacity="0.2"/>
+    </g>
+    <!-- ice cracks -->
+    <g stroke="#eaf6ff" stroke-opacity="0.35" fill="none" stroke-width="1">
+      <path d="M250 176 l30 18 l-12 22 l26 16"/>
+      <path d="M520 178 l-24 20 l16 20 l-20 18"/>
+      <path d="M700 206 l24 14 l-10 20"/>
+    </g>
+    <!-- little skater -->
+    <g transform="translate(360 196)" stroke="#0b1520" stroke-width="3" stroke-linecap="round" fill="none">
+      <circle cx="0" cy="-26" r="5" fill="#0b1520" stroke="none"/>
+      <path d="M0 -21 L0 -6"/>
+      <path d="M0 -16 L-10 -8 M0 -16 L10 -10"/>
+      <path d="M0 -6 L-9 8 M0 -6 L9 8"/>
+      <path d="M-14 10 L-4 10 M4 10 L14 10"/>
+    </g>
+    <!-- snow flecks -->
+    <g fill="#ffffff" fill-opacity="0.55">
+      <circle cx="180" cy="140" r="2"/><circle cx="300" cy="128" r="1.6"/><circle cx="430" cy="146" r="2"/>
+      <circle cx="560" cy="132" r="1.6"/><circle cx="660" cy="150" r="2"/><circle cx="780" cy="136" r="1.6"/>
+      <circle cx="240" cy="218" r="1.6"/><circle cx="500" cy="222" r="2"/><circle cx="720" cy="216" r="1.6"/>
+    </g>
+    <!-- frosted glass sheen over the card -->
+    <rect x="80" y="96" width="800" height="140" fill="#bfe3fb" fill-opacity="0.08"/>
+  </g>
+
+  <!-- card content hint (dimmed under the frost) -->
+  <text x="108" y="138" fill="#c7d5e6" fill-opacity="0.55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">描述你想要构建的内容……</text>
+
+  <!-- toolbar row above the frost edge for legibility -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#9aa7b8">
+    <text x="108" y="214">＋</text>
+    <text x="134" y="214">工具</text>
+    <text x="182" y="214">权限</text>
+  </g>
+  <rect x="782" y="196" width="72" height="30" rx="8" fill="#2f6feb"/>
+  <text x="818" y="216" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">发送</text>
+
+  <!-- caption chips -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">
+    <rect x="80" y="276" width="196" height="34" rx="17" fill="#182130" stroke="#2a3446"/>
+    <text x="178" y="298" text-anchor="middle" fill="#9fd4f2">冻结覆盖整张输入框</text>
+    <rect x="288" y="276" width="216" height="34" rx="17" fill="#182130" stroke="#2a3446"/>
+    <text x="396" y="298" text-anchor="middle" fill="#9fd4f2">覆盖面积实时跟随尺寸</text>
+    <rect x="516" y="276" width="188" height="34" rx="17" fill="#182130" stroke="#2a3446"/>
+    <text x="610" y="298" text-anchor="middle" fill="#9fd4f2">输入时约 0.8 秒解冻</text>
+  </g>
+
+  <text x="80" y="356" fill="#6f7b8c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Composer · idle → frozen · typing → thaw</text>
+</svg>
