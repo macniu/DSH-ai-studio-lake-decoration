@@ -22,12 +22,12 @@
 在 DSH 左侧「插件」页点击「添加插件」，在「包名或地址」中填入下面的地址并安装，然后完全退出并重启 DSH：
 
 ```text
-github:macniu/ai-studio-lake-decoration#path:plugin
+github:macniu/DSH-ai-studio-lake-decoration#path:plugin
 ```
 
 也可以直接选择本目录（绝对路径）在插件页安装。
 
-源码、预览图与完整安装教程见仓库主页：<https://github.com/macniu/ai-studio-lake-decoration>。
+源码、预览图与完整安装教程见仓库主页：<https://github.com/macniu/DSH-ai-studio-lake-decoration>。
 
 ## 使用说明
 

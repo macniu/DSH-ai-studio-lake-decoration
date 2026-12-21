@@ -7,9 +7,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/macniu/ai-studio-lake-decoration.git"
+    "url": "git+https://github.com/macniu/DSH-ai-studio-lake-decoration.git"
   },
-  "homepage": "https://github.com/macniu/ai-studio-lake-decoration#readme",
+  "homepage": "https://github.com/macniu/DSH-ai-studio-lake-decoration#readme",
   "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "frozen-lake", "composer"],
   "exports": {
     ".": "./index.js",

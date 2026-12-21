@@ -31,26 +31,26 @@
 3. 在「包名或地址」输入框粘贴：
 
    ```text
-   github:macniu/ai-studio-lake-decoration#path:plugin
+   github:macniu/DSH-ai-studio-lake-decoration#path:plugin
    ```
 
 4. 点击 **安装**，等待安装完成（首次安装时本机需要能访问 GitHub；如果走代理，请确保 git 的 `http.proxy` 已配置）。
 5. **完全退出并重新启动 DSH**（新插件需要重启后才会加载）。
 
-> 想锁定到某个版本，可在 `#` 后加上 40 位 commit：`github:macniu/ai-studio-lake-decoration#<commit>&path:plugin`。
+> 想锁定到某个版本，可在 `#` 后加上 40 位 commit：`github:macniu/DSH-ai-studio-lake-decoration#<commit>&path:plugin`。
 > 也可以直接输入本地目录路径（必须是绝对路径）安装。
 
 ### 方式二：命令行 / 本地目录
 
 ```bash
-git clone https://github.com/macniu/ai-studio-lake-decoration.git
+git clone https://github.com/macniu/DSH-ai-studio-lake-decoration.git
 # 然后把仓库里的 plugin 目录路径填进 DSH 的「添加插件」（绝对路径）
 ```
 
 或在 DSH 自带 pnpm 的 profile 目录里执行：
 
 ```bash
-pnpm add "github:macniu/ai-studio-lake-decoration#path:plugin"
+pnpm add "github:macniu/DSH-ai-studio-lake-decoration#path:plugin"
 ```
 
 ## 使用
