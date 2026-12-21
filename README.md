@@ -1,4 +1,6 @@
-# 输入框冰湖动画 · Frozen Lake Composer
+# DSH 插件 · 输入框冰湖动画（Frozen Lake Composer）
+
+`DSH-ai-studio-lake-decoration` — 一个 DeepSeek Harness（DSH）插件。
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai)（DSH）的对话输入框加一层 **Google AI Studio 风格的冰湖动画与磨砂折射**：停手 3 秒，整张输入框缓缓结冰，冰面下有小人在滑冰、冰钓、打冰球、放风筝、搭雪堡；一开始打字，冰面就在 0.8 秒内解冻，恢复清爽。
 
